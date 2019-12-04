@@ -14,6 +14,11 @@ Welcome to Alan's fork of "AMP Start 2.0", templates from ampstart.com which hav
 
 # Next.js templates
 
-* Initially creating a top level `nextjs` directory with a subdirectory per template `nextjs/gallery` etc.
+* Initially creating a top level `nextjs` directory with a subdirectory per template `nextjs/gallery` etc. Once all the old templates have been pushed into `templates/gallery/vanilla` directories, then can move the `nextjs/*` directories under the `templates` directory.
 * Put all files for AMP script in the template directory. This should have a working package.json file so you can run `yarn run dev` to try out (and developer/test) the project. Do not share CSS files with the `vanilla` directory.
 * Sebastian is creating an AMP component library in TypeScript, automatically generated from the AMP core source code (so all the attributes are automatically kept up to date). This will be then released as an NPM package and the Next.js directories will import the files form there.
+
+# amp.dev changes
+
+* Alan has a series of uncommitted changes to amp.dev to allow browsing of the component tree for the Next.js components created using anything else.
+* One of the outstanding requests from Paul Bakaus is to get the 
